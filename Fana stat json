@@ -1,0 +1,26 @@
+{
+  "account": "@F4na_",
+  "stats": {
+    "followers": 28660,
+    "following": 395,
+    "tweets": 4215,
+    "joined": "2019-01-15",
+    "location": "France"
+  },
+  "recent_tweets": [
+    {
+      "date": "2025-08-24",
+      "text": "Merci à tous pour le soutien ❤️",
+      "likes": 120,
+      "retweets": 45,
+      "replies": 10
+    },
+    {
+      "date": "2025-08-22",
+      "text": "Nouveau stream ce soir à 21h !",
+      "likes": 200,
+      "retweets": 60,
+      "replies": 15
+    }
+  ]
+}
